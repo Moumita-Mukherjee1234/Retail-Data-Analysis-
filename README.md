@@ -19,21 +19,13 @@ After understanding the dataset and business challenge, we formulated key analyt
 
 Key Questions:
 
-How many unique customers visited the store during the period?
-
-Should inventory focus on male or female clothing?
-
-Which seasons are represented in the dataset?
-
-What are the most purchased items and categories by season?
-
-What are the most popular item colors by season?
-
-Should stocking strategies vary by store location?
-
-Which locations are top-performing in terms of customer experience?
-
-Does having more than 10 previous purchases correlate with higher total spend?
+1. How many unique customers visited the store during the period?
+2. Should inventory focus on male or female clothing?
+3. Which seasons are represented in the dataset?
+4. What are the most purchased items and categories by season?
+5. Should stocking strategies vary by store location?
+6. Which locations are top-performing in terms of customer experience?
+7. Does having more than 10 previous purchases correlate with higher total spend?
 
 Summary of Findings & Recommendations
 1. Customer Base Overview
