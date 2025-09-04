@@ -3,7 +3,7 @@ Retail Data Analysis – Beginner SQL Project
 
 In this project, we analyze a customer sales trends dataset sourced from Kaggle. Acting as retail analytics specialists for a large store, our objective is to help the business answer a key question: How should the store optimize its inventory to maximize sales, reduce lost sales, and minimize dead stock?
 
-Phase 1: Understanding the Problem
+## Phase 1: Understanding the Problem
 
 We begin by reviewing the business context and examining the dataset:
 
@@ -13,11 +13,11 @@ Dataset overview: Customer purchase history, item details, seasonal information,
 
 Time period: Covers multiple seasons to capture sales trends throughout the year
 
-Phase 2: Define Questions & Plan Analysis
+## Phase 2: Define Questions & Plan Analysis
 
 After understanding the dataset and business challenge, we formulated key analytical questions and planned the SQL queries needed to answer them.
 
-Key Questions:
+### Key Questions:
 
 1. How many unique customers visited the store during the period?
 2. Should inventory focus on male or female clothing?
@@ -27,7 +27,7 @@ Key Questions:
 6. Which locations are top-performing in terms of customer experience?
 7. Does having more than 10 previous purchases correlate with higher total spend?
 
-Summary of Findings & Recommendations
+## Summary of Findings & Recommendations
 1. Customer Base Overview
 
 Total unique customers: 3,900
