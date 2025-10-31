@@ -1,5 +1,5 @@
 # Retail-Data-Analysis-
-Retail Data Analysis – Beginner SQL Project
+Retail Data Analysis – SQL Project
 
 In this project, we analyze a customer sales trends dataset sourced from Kaggle. Acting as retail analytics specialists for a large store, our objective is to help the business answer a key question: How should the store optimize its inventory to maximize sales, reduce lost sales, and minimize dead stock?
 
